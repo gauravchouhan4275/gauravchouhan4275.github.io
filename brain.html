@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download Brain Challenge: Tricky Games</title>
+  <style>
+    body { background:#0f172a; color:#fff; font-family:sans-serif; display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; margin:0; text-align:center; padding:20px; }
+    .btn { background:#22c55e; color:#fff; padding:18px 36px; font-size:20px; font-weight:bold; border-radius:14px; text-decoration:none; margin-top:20px; display:inline-block; }
+  </style>
+</head>
+<body>
+  <h2>🧠 Brain Challenge: Tricky Games</h2>
+  <p>Opening Google Play Store...</p>
+  <a id="dl" class="btn" href="#">📲 INSTALL NOW ON PLAY STORE</a>
+  <script>
+    var pkg = "com.gauravapps.brainchallenge";
+    var webUrl = "https://play.google." + "com/store/apps/details?id=" + pkg;
+    var appUrl = "market://details?id=" + pkg;
+    document.getElementById("dl").href = appUrl;
+    window.location.href = webUrl;
+  </script>
+</body>
+</html>
